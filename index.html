@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Movie Streaming</title>
+<style>
+body {
+    font-family: Arial;
+    background: #121212;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    background: #1c1c1c;
+}
+.movie {
+    padding: 20px;
+}
+button {
+    background: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: darkred;
+}
+video {
+    width: 100%;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>Public Domain Movies</header>
+
+<div class="movie">
+    <h2>Night of The Living Dead (1968)</h2>
+    <button onclick="playMovie('https://archive.org/download/night_of_the_living_dead/night_of_the_living_dead_512kb.mp4')">
+        ▶ Play Movie
+    </button>
+</div>
+
+<div class="movie">
+    <h2>His Girl Friday (1940)</h2>
+    <button onclick="playMovie('https://archive.org/download/HisGirlFriday/HisGirlFriday_512kb.mp4')">
+        ▶ Play Movie
+    </button>
+</div>
+
+<div class="movie">
+    <h2>Plan 9 From Outer Space (1959)</h2>
+    <button onclick="playMovie('https://archive.org/download/Plan_9_from_Outer_Space/Plan_9_from_Outer_Space_512kb.mp4')">
+        ▶ Play Movie
+    </button>
+</div>
+
+<video id="player" controls></video>
+
+<script>
+function playMovie(src) {
+    document.getElementById("player").src = src;
+    document.getElementById("player").play();
+}
+</script>
+
+</body>
+</html>
